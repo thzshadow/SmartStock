@@ -30,3 +30,18 @@ The credentials are intentionally visible for a classroom demonstration. This is
 - Sample products are inserted automatically on first run.
 - The current database is local to the machine running the app.
 - This MVP does not include email alerts, multi-user cloud sync, or a trained forecasting model.
+
+
+## My Contribution
+
+Role: Database & Backend Developer
+
+- Contributed to database schema design.
+- Integrated SQLite database.
+- Worked on SQL queries and CRUD operations.
+- Supported inventory data management.
+
+## Project Credits
+
+This project was developed collaboratively
+as a team project.
